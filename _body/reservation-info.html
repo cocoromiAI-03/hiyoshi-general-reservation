@@ -336,7 +336,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
 <!-- 当院の予約について（①の構成：①ボタンで選ぶ → ②内容を選ぶ） -->
 <section class="block" aria-labelledby="hrg-h-about">
   <h2 class="band-h" id="hrg-h-about">当院の予約について</h2>
-  <p class="lead">ご予約は<strong>WEB（24時間受付）またはLINE</strong>で承ります。WEB予約では、予約画面で「内科」をお選びください。お電話でのご予約・お問い合わせは<a href="tel:0453309428" class="num" data-reservation-method="tel" data-reservation-placement="specialty-guide">045-330-9428</a>へ。</p>
+  <p class="lead">ご予約は<strong>WEB（24時間受付）またはLINE</strong>で承ります。WEB予約では、予約画面で「内科」をお選びください。LINEは、友だち追加後、LINEの案内に沿ってお進みください。お電話でのご予約・お問い合わせは<a href="tel:0453309428" class="num" data-reservation-method="tel" data-reservation-placement="specialty-guide">045-330-9428</a>へ。</p>
 
   <h3 class="h4">受診の要点</h3>
   <div class="price summary">
@@ -355,14 +355,14 @@ body:has(#hrg) main#main-content{overflow:clip!important}
   <div class="bg-block">
     <div class="choices">
       <a class="choice" href="#hrg-general">
-        <span class="choice-ico"><svg class="ico"><use href="#hrg-i-steth"/></svg></span>
+        <span class="choice-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-steth"/></svg></span>
         <span><b>一般内科を希望</b><small>かぜ・発熱・体調不良・健診の結果など</small></span>
-        <span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span>
+        <span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span>
       </a>
       <a class="choice" href="#hrg-special">
-        <span class="choice-ico"><svg class="ico"><use href="#hrg-i-list"/></svg></span>
+        <span class="choice-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-list"/></svg></span>
         <span><b>専門外来を希望</b><small>呼吸器・糖尿病・甲状腺・血液</small></span>
-        <span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span>
+        <span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span>
       </a>
     </div>
   </div>
@@ -370,7 +370,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
   <h3 class="h4"><span class="step">2</span>一般内科と専門外来、それぞれご希望の内容を選んでください</h3>
 
   <div class="border-block" id="hrg-general">
-    <div class="tree"><span class="node"><svg class="ico"><use href="#hrg-i-steth"/></svg>一般内科を希望</span></div>
+    <div class="tree"><span class="node"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-steth"/></svg>一般内科を希望</span></div>
     <h4 class="h5">主な対象者</h4>
     <ul class="checks">
       <li><a href="https://hiyoshi-cocoromi-cl.jp/fever/">発熱・のどの痛み・咳・鼻水がある</a></li>
@@ -380,29 +380,29 @@ body:has(#hrg) main#main-content{overflow:clip!important}
       <li>高血圧・脂質異常症などの生活習慣病を相談したい</li>
       <li>頭痛・腹痛・下痢・倦怠感・動悸・息切れがある</li>
     </ul>
+    <div class="note">
+      <p><strong>発熱・かぜ症状の方へ</strong></p>
+      <p>発熱・かぜ症状の受診方法は、<a href="https://hiyoshi-cocoromi-cl.jp/fever/">発熱外来のページ</a>をご確認ください。</p>
+    </div>
 
     <h4 class="h4">何科か迷ったら、まずは総合内科へ</h4>
     <p>発熱やかぜ症状だけでなく、長引く咳、健診異常、貧血、原因のはっきりしない体調不良なども、まずは内科でご相談いただけます。総合内科専門医と各科の専門医が連携して診ます。WEB予約では、予約画面で<strong>「内科」</strong>をお選びください。</p>
     <div class="reserve">
-      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-web"/></svg></span><span>総合内科を<br>WEB予約</span></a>
-      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
-      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>お電話でのご予約</small></span></a>
-    </div>
-    <div class="note">
-      <p><strong>発熱・かぜ症状の方へ</strong></p>
-      <p>発熱・かぜ症状の受診方法は、<a href="https://hiyoshi-cocoromi-cl.jp/fever/">発熱外来のページ</a>をご確認ください。</p>
+      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-web"/></svg></span><span>総合内科を<br>WEB予約</span></a>
+      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
+      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>お電話でのご予約</small></span></a>
     </div>
   </div>
 
   <div class="border-block" id="hrg-special">
     <div class="tree vlist">
-      <span class="node"><svg class="ico"><use href="#hrg-i-list"/></svg>専門外来を希望</span>
+      <span class="node"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-list"/></svg>専門外来を希望</span>
       <span class="tree-stem" aria-hidden="true"></span>
       <ul class="branches">
-        <li class="branch"><a href="#hrg-resp"><span><b>呼吸器内科</b>を受診したい<small>長引く咳・喘息・睡眠時無呼吸</small></span><span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span></a></li>
-        <li class="branch"><a href="#hrg-dm"><span><b>糖尿病内科</b>を受診したい<small>血糖値・HbA1c・生活習慣病</small></span><span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span></a></li>
-        <li class="branch"><a href="#hrg-thyroid"><span><b>甲状腺内科</b>を受診したい<small>動悸・体重の変化・脱力感</small></span><span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span></a></li>
-        <li class="branch"><a href="#hrg-hema"><span><b>血液内科・貧血外来</b>を受診したい<small>貧血・あざ・点状出血・リンパ節の腫れ</small></span><span class="chev"><svg class="ico"><use href="#hrg-i-down"/></svg></span></a></li>
+        <li class="branch"><a href="#hrg-resp"><span><b>呼吸器内科</b>を受診したい<small>長引く咳・喘息・睡眠時無呼吸</small></span><span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span></a></li>
+        <li class="branch"><a href="#hrg-dm"><span><b>糖尿病内科</b>を受診したい<small>血糖値・HbA1c・生活習慣病</small></span><span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span></a></li>
+        <li class="branch"><a href="#hrg-thyroid"><span><b>甲状腺内科</b>を受診したい<small>動悸・体重の変化・脱力感</small></span><span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span></a></li>
+        <li class="branch"><a href="#hrg-hema"><span><b>血液内科・貧血外来</b>を受診したい<small>貧血・あざ・点状出血・リンパ節の腫れ</small></span><span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span></a></li>
       </ul>
     </div>
     <p class="small">腎臓内科は2027年1月開始予定です（<a href="#hrg-neph">腎臓内科のご案内</a>）。</p>
@@ -429,11 +429,11 @@ body:has(#hrg) main#main-content{overflow:clip!important}
       <div class="point"><dt>総合内科で定期診察を受けたい方</dt><dd>予約画面で「内科」をお選びください（<a href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide">総合内科のWEB予約</a>）。必要に応じて院内の専門医と連携します。</dd></div>
     </dl>
     <div class="reserve">
-      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-time-slot?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea&amp;bookingMenuId=eb984649-791f-467f-b668-7d9d915d8e26" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-web"/></svg></span><span>呼吸器内科を<br>WEB予約</span></a>
-      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
-      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>電話で予約</small></span></a>
+      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-time-slot?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea&amp;bookingMenuId=eb984649-791f-467f-b668-7d9d915d8e26" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-web"/></svg></span><span>呼吸器内科を<br>WEB予約</span></a>
+      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
+      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>お電話でのお問い合わせ</small></span></a>
     </div>
-    <a class="morelink" href="https://hiyoshi-cocoromi-cl.jp/general/respiratory/">呼吸器内科の詳細<svg class="ico"><use href="#hrg-i-chev"/></svg></a>
+    <a class="morelink" href="https://hiyoshi-cocoromi-cl.jp/general/respiratory/">呼吸器内科の詳細<svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-chev"/></svg></a>
   </div>
 
   <div class="block" id="hrg-dm">
@@ -450,11 +450,11 @@ body:has(#hrg) main#main-content{overflow:clip!important}
       <div class="point"><dt>総合内科で定期診察を受けたい方</dt><dd>予約画面で「内科」をお選びください（<a href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide">総合内科のWEB予約</a>）。必要に応じて院内の専門医と連携します。</dd></div>
     </dl>
     <div class="reserve">
-      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-time-slot?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea&amp;bookingMenuId=630b76f2-9f2c-4dcb-b88c-5779c526e333" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-web"/></svg></span><span>糖尿病内科を<br>WEB予約</span></a>
-      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
-      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>電話で予約</small></span></a>
+      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-time-slot?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea&amp;bookingMenuId=630b76f2-9f2c-4dcb-b88c-5779c526e333" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-web"/></svg></span><span>糖尿病内科を<br>WEB予約</span></a>
+      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
+      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>お電話でのお問い合わせ</small></span></a>
     </div>
-    <a class="morelink" href="https://hiyoshi-cocoromi-cl.jp/general/dm/">糖尿病内科の詳細<svg class="ico"><use href="#hrg-i-chev"/></svg></a>
+    <a class="morelink" href="https://hiyoshi-cocoromi-cl.jp/general/dm/">糖尿病内科の詳細<svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-chev"/></svg></a>
   </div>
 
   <div class="block" id="hrg-thyroid">
@@ -472,11 +472,11 @@ body:has(#hrg) main#main-content{overflow:clip!important}
       <div class="point"><dt>総合内科で定期診察を受けたい方</dt><dd>予約画面で「内科」をお選びください（<a href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide">総合内科のWEB予約</a>）。必要に応じて院内の専門医と連携します。</dd></div>
     </dl>
     <div class="reserve">
-      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-time-slot?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea&amp;bookingMenuId=f5f88c2c-4c0d-4588-96f9-001d1e920938" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-web"/></svg></span><span>甲状腺内科を<br>WEB予約</span></a>
-      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
-      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>電話で予約</small></span></a>
+      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-time-slot?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea&amp;bookingMenuId=f5f88c2c-4c0d-4588-96f9-001d1e920938" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-web"/></svg></span><span>甲状腺内科を<br>WEB予約</span></a>
+      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
+      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>お電話でのお問い合わせ</small></span></a>
     </div>
-    <a class="morelink" href="https://hiyoshi-cocoromi-cl.jp/general/thyroid/">甲状腺内科の詳細<svg class="ico"><use href="#hrg-i-chev"/></svg></a>
+    <a class="morelink" href="https://hiyoshi-cocoromi-cl.jp/general/thyroid/">甲状腺内科の詳細<svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-chev"/></svg></a>
   </div>
 
   <div class="block" id="hrg-hema">
@@ -495,11 +495,11 @@ body:has(#hrg) main#main-content{overflow:clip!important}
       <div class="point"><dt>総合内科で定期診察を受けたい方</dt><dd>予約画面で「内科」をお選びください（<a href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide">総合内科のWEB予約</a>）。必要に応じて院内の専門医と連携します。</dd></div>
     </dl>
     <div class="reserve">
-      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-time-slot?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea&amp;bookingMenuId=de6100f8-f474-4a6d-8d08-8a5bee1a6668" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-web"/></svg></span><span>血液内科を<br>WEB予約</span></a>
-      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
-      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>電話で予約</small></span></a>
+      <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-time-slot?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea&amp;bookingMenuId=de6100f8-f474-4a6d-8d08-8a5bee1a6668" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-web"/></svg></span><span>血液内科を<br>WEB予約</span></a>
+      <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-line"/></svg></span><span>LINEで予約</span></a>
+      <a class="rbtn tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><span class="tag"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-tel"/></svg></span><span><b>045-330-9428</b><small>お電話でのお問い合わせ</small></span></a>
     </div>
-    <a class="morelink" href="https://hiyoshi-cocoromi-cl.jp/general/hematology/">血液内科・貧血外来の詳細<svg class="ico"><use href="#hrg-i-chev"/></svg></a>
+    <a class="morelink" href="https://hiyoshi-cocoromi-cl.jp/general/hematology/">血液内科・貧血外来の詳細<svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-chev"/></svg></a>
   </div>
 
   <div class="block" id="hrg-neph">
@@ -521,7 +521,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
     <summary>受診の流れ（Step 01〜06）<span class="pm" aria-hidden="true"></span></summary>
     <ol class="steps">
       <li><span class="sn">STEP 01</span><div><b>WEBまたはLINEで予約</b><span>WEB予約は24時間受け付けています。お電話でもご予約いただけます。</span></div></li>
-      <li><span class="sn">STEP 02</span><div><b>事前問診の入力</b><span>来院前にスマホで入力。待ち時間が短くなります</span></div></li>
+      <li><span class="sn">STEP 02</span><div><b>事前問診の入力</b><span>来院前にスマホで入力。待ち時間の短縮につながります</span></div></li>
       <li><span class="sn">STEP 03</span><div><b>ご来院・受付</b><span>受付でマイナ保険証または資格確認書と、お持ちの方は診察券をご提示ください</span></div></li>
       <li><span class="sn">STEP 04</span><div><b>診察</b><span>症状とこれまでの経過をうかがい、必要な検査を判断します</span></div></li>
       <li><span class="sn">STEP 05</span><div><b>検査・処方</b><span>血液検査・レントゲン・心電図などは院内で対応します</span></div></li>
@@ -571,9 +571,9 @@ body:has(#hrg) main#main-content{overflow:clip!important}
 
   <h3 class="h4">受診前に確認したい記事</h3>
   <div class="sub-cards">
-    <a class="sub-card" href="https://hiyoshi-cocoromi-cl.jp/general/checkup-results/"><b>健診で異常を指摘された方へ<svg class="ico"><use href="#hrg-i-chev"/></svg></b><span>健康診断の結果で、気になる項目がある方へ。</span></a>
-    <a class="sub-card" href="https://hiyoshi-cocoromi-cl.jp/general/respiratory/cough-throat-department/"><b>咳・のどの症状は何科へ？<svg class="ico"><use href="#hrg-i-chev"/></svg></b><span>相談先の目安をまとめました。</span></a>
-    <a class="sub-card" href="https://hiyoshi-cocoromi-cl.jp/general/thyroid/test-values/"><b>TSH・FT4・FT3の検査結果の見方<svg class="ico"><use href="#hrg-i-chev"/></svg></b><span>甲状腺の検査の数値が気になる方へ。</span></a>
+    <a class="sub-card" href="https://hiyoshi-cocoromi-cl.jp/general/checkup-results/"><b>健診で異常を指摘された方へ<svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-chev"/></svg></b><span>健康診断の結果で、気になる項目がある方へ。</span></a>
+    <a class="sub-card" href="https://hiyoshi-cocoromi-cl.jp/general/respiratory/cough-throat-department/"><b>咳・のどの症状は何科へ？<svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-chev"/></svg></b><span>相談先の目安をまとめました。</span></a>
+    <a class="sub-card" href="https://hiyoshi-cocoromi-cl.jp/general/thyroid/test-values/"><b>TSH・FT4・FT3の検査結果の見方<svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-chev"/></svg></b><span>甲状腺の検査の数値が気になる方へ。</span></a>
   </div>
 </section>
 </div>
@@ -584,9 +584,9 @@ body:has(#hrg) main#main-content{overflow:clip!important}
       <h2>ご予約・お問い合わせ<span class="en">Contact</span></h2>
       <div class="side-body">
         <p class="side-catch"><span>平日<br>21時まで</span><i>×</i><span>土日祝<br>も診療</span></p>
-        <a class="side-btn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><svg class="ico"><use href="#hrg-i-web"/></svg>WEB予約</a>
-        <a class="side-btn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><svg class="ico"><use href="#hrg-i-line"/></svg>LINE予約</a>
-        <a class="side-tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><b><svg class="ico"><use href="#hrg-i-tel"/></svg>045-330-9428</b><small>お電話でのご予約・お問い合わせ</small></a>
+        <a class="side-btn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-web"/></svg>WEB予約</a>
+        <a class="side-btn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-line"/></svg>LINE予約</a>
+        <a class="side-tel" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide"><b><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-tel"/></svg>045-330-9428</b><small>お電話でのご予約・お問い合わせ</small></a>
         <p class="small">平日 9:00〜13:00／14:30〜21:00<br>土日祝 9:00〜13:00／14:00〜18:00<br>最終受付は診療終了の15分前です。</p>
       </div>
     </section>
@@ -604,7 +604,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
     <section class="side-card">
       <h2>医師紹介<span class="en">Doctor</span></h2>
       <div class="side-body">
-        <p class="side-doc"><span class="small">総合内科</span><b>阪口 正洋</b><span>総合内科専門医・指導医<br>血液専門医・指導医</span></p>
+        <p class="side-doc"><span class="small">総合内科</span><b>阪口 正洋</b><span>総合内科専門医・指導医（日本内科学会）<br>血液専門医・指導医（日本血液学会）</span></p>
         <div class="side-links">
           <a href="https://hiyoshi-cocoromi-cl.jp/doctor/">医師紹介を見る</a>
           <a href="https://hiyoshi-cocoromi-cl.jp/about/medical-cooperation/">日医大との連携を見る</a>
@@ -638,7 +638,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
         <div class="clinic-btns">
           <a class="rbtn" href="https://hiyoshi-cocoromi-cl.jp/general/">総合内科のページ</a>
           <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide">診察WEB予約</a>
-          <a class="rbtn" href="https://maps.app.goo.gl/gn3tb5wKqoHdDRLw9" target="_blank" rel="noopener"><svg class="ico"><use href="#hrg-i-pin"/></svg>Google Map</a>
+          <a class="rbtn" href="https://maps.app.goo.gl/gn3tb5wKqoHdDRLw9" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-pin"/></svg>Google Map</a>
           <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide">LINE予約</a>
         </div>
       </div>
