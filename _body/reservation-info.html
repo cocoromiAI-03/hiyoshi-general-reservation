@@ -1,4 +1,4 @@
-<!-- 総合内科の受診方法（v0.1.0・2026-12-09・oomori/Hiyoshi-general-reservation/tools/build_general.py）。見本①（luxe パターン1）の構成・部品の作りで、②（この本番ページ）の内容を組み直し、色は②の画面で測った色にしたもの。CSS は #hrg の中だけに効く。上のメニュー・画面下の予約バー・本文の下の予約の区画・フッターはテーマの色のまま -->
+<!-- 総合内科の受診方法（v0.2.0・2026-12-10・oomori/Hiyoshi-general-reservation/tools/build_general.py）。見本①（luxe パターン1）の構成・部品の作りで、②（この本番ページ）の内容を組み直し、色は②の画面で測った色にしたもの。手順の見出し・余白・クリニックのご案内の並びは消化器内科の受診方法（page 10868）にそろえた。CSS は #hrg の中だけに効く。上のメニュー・画面下の予約バー・本文の下の予約の区画・フッターはテーマの色のまま -->
 <!-- ↓ ②の本文の頭にあった指定（そのまま） -->
 <style>.patient-specialty-return{display:none!important}.section-cta .div-section-cta-catchline em,.section-cta .h-section-cta-title em,.section-cta .h-cta-subtitle,.section-cta .h-cta-subtitle strong,.section-cta .h-cta-subtitle strong span{color:#b55b00!important}.section-cta .div-cta-icon img{object-position:-9999px 0;background:#b55b00;-webkit-mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_general/images/icon-stethoscope.svg) center/contain no-repeat;mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_general/images/icon-stethoscope.svg) center/contain no-repeat}html body main section.section-cta:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy)>.div-section-container{gap:8px!important;padding-block:24px!important}html body main section.section-cta .div-cta:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){gap:6px!important}html body main section.section-cta .div-cta-title:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){gap:2px!important}html body main section.section-cta .div-cta-catchline:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){gap:0!important}html body main section.section-cta h4.h-cta-subtitle:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){padding-bottom:6px!important}@media (min-width:768px){html body main section.section-cta h4.h-cta-subtitle strong:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){font-size:min(4.06vw,60px)!important;line-height:1.25!important;margin-top:2px!important;margin-bottom:0!important;display:block!important}html body main section.section-cta .div-cta-catchline:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){margin-top:0!important}html body main section.section-cta h4.h-cta-subtitle:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){font-size:min(1.9vw,26px)!important;line-height:1.4!important;margin-top:6px!important;margin-bottom:4px!important}html body main section.section-cta h3.h-cta-title:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){float:none!important;transform:none!important;translate:none!important;display:table!important;margin:0 auto!important}html body main section.section-cta .ul-cta-catchline strong:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){font-size:min(3vw,44px)!important;line-height:1.1!important}}.hy-vsum{width:calc(100% - 32px)!important;max-width:1120px!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important}</style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -264,7 +264,7 @@
 #hrg .clinic-head .en{font-size:14px;color:#FFFFFF}
 #hrg .floor li{background:#FAF6F0;border-color:#E2DED6}
 
-/* ===== ②（総合内科の受診方法）の色に合わせるための追加（v0.1.0・tools/build_general.py） ===== */
+/* ===== ②（総合内科の受診方法）の色に合わせるための追加（v0.2.0・tools/build_general.py） ===== */
 /* 地は②の本文の地 */
 #hrg{background:#FAF8F5}
 /* 右の欄がスクロールに付いてくるように：テーマの main は overflow:hidden（＝追従が効かない）。このページだけ、
@@ -307,6 +307,16 @@ body:has(#hrg) main#main-content{overflow:clip!important}
 #hrg .tree.vlist .branches::before{display:none}
 #hrg .tree.vlist .branch::before{top:50%;left:-22px;width:22px;height:1px}
 #hrg .tree.vlist .branch::after{content:"";position:absolute;left:-22px;top:-12px;width:1px;height:calc(50% + 13px)}
+/* ===== v0.2.0：消化器内科の受診方法（page 10868・v0.5.3〜v0.5.8）と同じ形に ===== */
+/* 「専門外来を希望」の枠の地を、手順1のカードの地（.bg-block と同じ淡いクリーム）に（消化器 v0.5.3） */
+#hrg #hrg-special{background:var(--beige)}
+/* 「2 専門外来の予約は…」の上を広く（区切り）・「専門医への相談と…」を上の枠に寄せる（消化器 v0.5.4 と同じ値） */
+#hrg #hrg-h-special{margin-top:28px}
+#hrg #hrg-special-reserve{margin-top:-32px}
+/* クリニックのご案内は 左＝診療時間の表・右＝連絡先とボタンを同じ幅（1：1）（消化器 v0.5.6〜v0.5.8） */
+@media (min-width:861px){#hrg .clinic{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+/* 手順の見出しは言葉の区切り（<wbr>）でだけ折る：スマホで「下記か／ら選んで」と切れていたため（はみ出しそうなときだけ途中でも折る） */
+#hrg .h4 .kp{word-break:keep-all;overflow-wrap:anywhere}
 </style>
 <!-- H1-MAIN -->
 <div id="hrg">
@@ -351,7 +361,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
     </table>
   </div>
 
-  <h3 class="h4"><span class="step">1</span>ご希望の内容を選んで、タップして進んでください</h3>
+  <h3 class="h4"><span class="step">1</span><span class="kp">一般内科と<wbr>専門外来、<wbr>それぞれ<wbr>ご希望の<wbr>内容を<wbr>選んでください</span></h3>
   <div class="bg-block">
     <div class="choices">
       <a class="choice" href="#hrg-general">
@@ -361,13 +371,11 @@ body:has(#hrg) main#main-content{overflow:clip!important}
       </a>
       <a class="choice" href="#hrg-special">
         <span class="choice-ico"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-list"/></svg></span>
-        <span><b>専門外来を希望</b><small>呼吸器・糖尿病・甲状腺・血液</small></span>
+        <span><b>専門外来を希望</b><small>呼吸器・糖尿病・甲状腺・血液・腎臓</small></span>
         <span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span>
       </a>
     </div>
   </div>
-
-  <h3 class="h4"><span class="step">2</span>一般内科と専門外来、それぞれご希望の内容を選んでください</h3>
 
   <div class="border-block" id="hrg-general">
     <div class="tree"><span class="node"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-steth"/></svg>一般内科を希望</span></div>
@@ -394,6 +402,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
     </div>
   </div>
 
+  <h3 class="h4" id="hrg-h-special"><span class="step">2</span><span class="kp">専門外来の<wbr>予約は、<wbr>下記から<wbr>選んで<wbr>お進み<wbr>ください</span></h3>
   <div class="border-block" id="hrg-special">
     <div class="tree vlist">
       <span class="node"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-list"/></svg>専門外来を希望</span>
@@ -403,15 +412,14 @@ body:has(#hrg) main#main-content{overflow:clip!important}
         <li class="branch"><a href="#hrg-dm"><span><b>糖尿病内科</b>を受診したい<small>血糖値・HbA1c・生活習慣病</small></span><span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span></a></li>
         <li class="branch"><a href="#hrg-thyroid"><span><b>甲状腺内科</b>を受診したい<small>動悸・体重の変化・脱力感</small></span><span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span></a></li>
         <li class="branch"><a href="#hrg-hema"><span><b>血液内科・貧血外来</b>を受診したい<small>貧血・あざ・点状出血・リンパ節の腫れ</small></span><span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span></a></li>
+        <li class="branch"><a href="#hrg-neph"><span><b>腎臓内科</b>を受診したい<small>2027年1月開始予定</small></span><span class="chev"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-down"/></svg></span></a></li>
       </ul>
     </div>
-    <p class="small">腎臓内科は2027年1月開始予定です（<a href="#hrg-neph">腎臓内科のご案内</a>）。</p>
   </div>
 </section>
 
 <!-- 専門外来の予約（①の構成：検査ごとの予約） -->
-<section class="block" aria-labelledby="hrg-h-special">
-  <h2 class="band-h" id="hrg-h-special">専門外来の予約は、下記から選んでお進みください</h2>
+<section class="block" id="hrg-special-reserve" aria-label="専門外来の予約">
   <p class="small">専門医への相談と、総合内科での定期診察で予約先が異なります。専門分野の診療日は、各専門外来のページでご確認ください。祝日の総合内科は一般診療のみです。</p>
 
   <div class="block" id="hrg-resp">
@@ -630,19 +638,6 @@ body:has(#hrg) main#main-content{overflow:clip!important}
         <span class="en">Hiyoshi Cocoromi Clinic</span>
       </div>
       <div class="clinic-col">
-        <dl>
-          <dt>TEL</dt><dd><a class="tel-big" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide">045-330-9428</a><br><span class="small">お電話でのご予約・お問い合わせ</span></dd>
-          <dt>住所</dt><dd>〒223-0061<br>神奈川県横浜市港北区日吉2-1-4</dd>
-          <dt>最寄駅</dt><dd>東急東横線・目黒線、横浜市営地下鉄グリーンライン日吉駅西口直結 東急百貨店隣接</dd>
-        </dl>
-        <div class="clinic-btns">
-          <a class="rbtn" href="https://hiyoshi-cocoromi-cl.jp/general/">総合内科のページ</a>
-          <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide">診察WEB予約</a>
-          <a class="rbtn" href="https://maps.app.goo.gl/gn3tb5wKqoHdDRLw9" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-pin"/></svg>Google Map</a>
-          <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide">LINE予約</a>
-        </div>
-      </div>
-      <div class="clinic-col">
         <h4 class="h5">総合内科の曜日別診療時間</h4>
         <div class="hours">
           <table>
@@ -659,6 +654,19 @@ body:has(#hrg) main#main-content{overflow:clip!important}
         <ul class="floor">
           <li>呼吸器内科</li><li>糖尿病内科</li><li>甲状腺内科</li><li>血液内科・貧血外来</li><li>腎臓内科（2027年1月開始予定）</li>
         </ul>
+      </div>
+      <div class="clinic-col">
+        <dl>
+          <dt>TEL</dt><dd><a class="tel-big" href="tel:0453309428" data-reservation-method="tel" data-reservation-placement="specialty-guide">045-330-9428</a><br><span class="small">お電話でのご予約・お問い合わせ</span></dd>
+          <dt>住所</dt><dd>〒223-0061<br>神奈川県横浜市港北区日吉2-1-4</dd>
+          <dt>最寄駅</dt><dd>東急東横線・目黒線、横浜市営地下鉄グリーンライン日吉駅西口直結 東急百貨店隣接</dd>
+        </dl>
+        <div class="clinic-btns">
+          <a class="rbtn" href="https://hiyoshi-cocoromi-cl.jp/general/">総合内科のページ</a>
+          <a class="rbtn web" href="https://wakumy.lyd.inc/clinic/hg11049/booking/select-booking-menu?medicalDepartmentId=b0f81077-ca58-4105-b6c5-c460c7a119ea" target="_blank" rel="noopener" data-reservation-method="web" data-reservation-placement="specialty-guide">診察WEB予約</a>
+          <a class="rbtn" href="https://maps.app.goo.gl/gn3tb5wKqoHdDRLw9" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#hrg-i-pin"/></svg>Google Map</a>
+          <a class="rbtn line" href="https://lin.ee/6dEl52T" target="_blank" rel="noopener" data-reservation-method="line" data-reservation-placement="specialty-guide">LINE予約</a>
+        </div>
       </div>
     </article>
   </div>
