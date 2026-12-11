@@ -1,4 +1,4 @@
-<!-- 総合内科の受診方法（v0.2.1・2026-12-11・oomori/Hiyoshi-general-reservation/tools/build_general.py）。見本①（luxe パターン1）の構成・部品の作りで、②（この本番ページ）の内容を組み直し、色は②の画面で測った色にしたもの。手順の見出し・余白・クリニックのご案内の並びは消化器内科の受診方法（page 10868）にそろえた。CSS は #hrg の中だけに効く。上のメニュー・画面下の予約バー・本文の下の予約の区画・フッターはテーマの色のまま -->
+<!-- 総合内科の受診方法（v0.2.2・2026-12-11・oomori/Hiyoshi-general-reservation/tools/build_general.py）。見本①（luxe パターン1）の構成・部品の作りで、②（この本番ページ）の内容を組み直し、色は②の画面で測った色にしたもの。手順の見出し・余白・クリニックのご案内の並びは消化器内科の受診方法（page 10868）にそろえた。CSS は #hrg の中だけに効く。上のメニュー・画面下の予約バー・本文の下の予約の区画・フッターはテーマの色のまま -->
 <!-- ↓ ②の本文の頭にあった指定（そのまま） -->
 <style>.patient-specialty-return{display:none!important}.section-cta .div-section-cta-catchline em,.section-cta .h-section-cta-title em,.section-cta .h-cta-subtitle,.section-cta .h-cta-subtitle strong,.section-cta .h-cta-subtitle strong span{color:#b55b00!important}.section-cta .div-cta-icon img{object-position:-9999px 0;background:#b55b00;-webkit-mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_general/images/icon-stethoscope.svg) center/contain no-repeat;mask:url(https://hiyoshi-cocoromi-cl.jp/wp-content/themes/hiyoshi/assets_general/images/icon-stethoscope.svg) center/contain no-repeat}html body main section.section-cta:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy)>.div-section-container{gap:8px!important;padding-block:24px!important}html body main section.section-cta .div-cta:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){gap:6px!important}html body main section.section-cta .div-cta-title:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){gap:2px!important}html body main section.section-cta .div-cta-catchline:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){gap:0!important}html body main section.section-cta h4.h-cta-subtitle:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){padding-bottom:6px!important}@media (min-width:768px){html body main section.section-cta h4.h-cta-subtitle strong:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){font-size:min(4.06vw,60px)!important;line-height:1.25!important;margin-top:2px!important;margin-bottom:0!important;display:block!important}html body main section.section-cta .div-cta-catchline:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){margin-top:0!important}html body main section.section-cta h4.h-cta-subtitle:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){font-size:min(1.9vw,26px)!important;line-height:1.4!important;margin-top:6px!important;margin-bottom:4px!important}html body main section.section-cta h3.h-cta-title:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){float:none!important;transform:none!important;translate:none!important;display:table!important;margin:0 auto!important}html body main section.section-cta .ul-cta-catchline strong:not(#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy#hy){font-size:min(3vw,44px)!important;line-height:1.1!important}}.hy-vsum{width:calc(100% - 32px)!important;max-width:1120px!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box!important}</style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -264,7 +264,7 @@
 #hrg .clinic-head .en{font-size:14px;color:#FFFFFF}
 #hrg .floor li{background:#FAF6F0;border-color:#E2DED6}
 
-/* ===== ②（総合内科の受診方法）の色に合わせるための追加（v0.2.1・tools/build_general.py） ===== */
+/* ===== ②（総合内科の受診方法）の色に合わせるための追加（v0.2.2・tools/build_general.py） ===== */
 /* 地は②の本文の地 */
 #hrg{background:#FAF8F5}
 /* 右の欄がスクロールに付いてくるように：テーマの main は overflow:hidden（＝追従が効かない）。このページだけ、
@@ -292,10 +292,6 @@ body:has(#hrg) main#main-content{overflow:clip!important}
 #hrg .rbtn.web .tag{background:rgba(61,42,18,.1);color:#3D2A12}
 /* クリニックのご案内の見出し帯：科の色→フッターの色 */
 #hrg .clinic-head{background:linear-gradient(135deg,#B55B00,#944B00)}
-/* 診療のご案内（v0.2.0 までの見出しは「受診の要点」・②の内容）：①の料金表の作りに、項目名の欄だけ淡いクリーム */
-#hrg .summary tbody th{width:7.5em;white-space:nowrap;background:#FBF1E4;color:#8A4500;font-weight:700}
-#hrg .summary td .small{display:block;margin-top:2px}
-@media (max-width:480px){#hrg .summary tbody th{width:auto;padding-inline:8px}}
 /* 2つ並びの要点（専門医の枠／総合内科の枠） */
 #hrg .points.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:720px){#hrg .points.two{grid-template-columns:minmax(0,1fr)}}
@@ -347,19 +343,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
 <section class="block" aria-labelledby="hrg-h-about">
   <h2 class="band-h" id="hrg-h-about">当院の予約について</h2>
   <p class="lead">ご予約は<strong>WEB（24時間受付）またはLINE</strong>で承ります。WEB予約では、予約画面で「内科」をお選びください。LINEは、友だち追加後、LINEの案内に沿ってお進みください。お電話でのご予約・お問い合わせは<a href="tel:0453309428" class="num" data-reservation-method="tel" data-reservation-placement="specialty-guide">045-330-9428</a>へ。</p>
-
-  <h3 class="h4">診療のご案内</h3>
-  <div class="price summary">
-    <table>
-      <tbody>
-        <tr><th scope="row">予約</th><td>WEB（24時間受付）またはLINE。予約画面で「内科」をお選びください。</td></tr>
-        <tr><th scope="row">診療時間</th><td>月〜金 9:00〜13:00／14:30〜21:00<br>土日祝 9:00〜13:00／14:00〜18:00<br><span class="small">最終受付は診療終了の15分前です。<a href="#hrg-clinic">曜日別の診療時間</a></span></td></tr>
-        <tr><th scope="row">対象</th><td>12歳以上の方。12歳未満のお子さまは<a href="https://hiyoshi-cocoromi-cl.jp/ent/">耳鼻咽喉科</a>で診察します。</td></tr>
-        <tr><th scope="row">持ち物</th><td>マイナ保険証または資格確認書。お持ちの方は診察券。</td></tr>
-        <tr><th scope="row">来院前</th><td>予約後に届く事前問診をご入力ください。</td></tr>
-      </tbody>
-    </table>
-  </div>
+  <p class="lead" id="hrg-age">総合内科は<strong>12歳以上の方</strong>が対象です。12歳未満のお子さまは<a href="https://hiyoshi-cocoromi-cl.jp/ent/">耳鼻咽喉科</a>で診察します。</p>
 
   <h3 class="h4"><span class="step">1</span><span class="kp">一般内科と<wbr>専門外来、<wbr>それぞれ<wbr>ご希望の<wbr>内容を<wbr>選んでください</span></h3>
   <div class="bg-block">
@@ -522,7 +506,7 @@ body:has(#hrg) main#main-content{overflow:clip!important}
   <h2 class="band-h" id="visit-flow-title">予約から当日まで</h2>
   <dl class="points">
     <div class="point"><dt>予約する</dt><dd>上の予約ボタンから、希望する日時をお選びください。</dd></div>
-    <div class="point"><dt>来院前に準備する</dt><dd>事前問診の案内が届いたら、来院前にご入力ください。</dd></div>
+    <div class="point"><dt>来院前に準備する</dt><dd>事前問診の案内が届いたら、来院前にご入力ください。マイナ保険証または資格確認書をお持ちください。お持ちの方は診察券もご用意ください。</dd></div>
     <div class="point"><dt>受付・診察・会計</dt><dd>来院したら受付へお越しください。診察後は会計の案内に沿ってお進みください。</dd></div>
   </dl>
   <details class="flow">
